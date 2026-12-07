@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cypress Outdoor Services Inc | Landscaping in Winter Garden, FL</title>
+<meta name="description" content="Landscaping, lawn care, irrigation and paver installation for homes and businesses in Winter Garden, Windermere, Ocoee and nearby.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ec;
+  --card:#fdfbf7;
+  --raised:#eee9de;
+  --ink:#1f2a22;
+  --ink-2:#4f5a51;
+  --muted:#6f786f;
+  --line:rgba(31,42,34,.10);
+  --deep:#1d2f24;
+  --deep-2:#26402f;
+  --deep-text:#f3efe4;
+  --deep-text-2:#c3cbbb;
+  --accent:#2f5a3c;
+  --accent-hover:#264a31;
+  --star:#b7791f;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,Segoe UI,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 32px}}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(246,243,236,.92);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.005em}
+.brand svg{width:28px;height:28px;flex:none}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--muted);line-height:1.2}
+@media(max-width:420px){.b2{display:none}.brand{font-size:16px}.top .btn-sm{padding:0 12px;font-size:14px}.top .btn-sm svg{display:none}}
+.nav{display:none;gap:24px}
+.nav a{text-decoration:none;font-size:15px;color:var(--ink-2)}
+.nav a:hover{color:var(--ink)}
+@media(min-width:820px){.nav{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;font-weight:500;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background-color 160ms var(--ease),border-color 160ms var(--ease),transform 120ms var(--ease);white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;stroke-width:1.5}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:rgba(31,42,34,.22)}
+.btn-ghost:hover{background:var(--raised)}
+.btn-sm{height:40px;padding:0 16px;font-size:15px;border-radius:8px}
+.btn-light{background:var(--deep-text);color:var(--deep)}
+.btn-light:hover{background:#fff}
+.btn-outline-light{border-color:rgba(243,239,228,.35);color:var(--deep-text)}
+.btn-outline-light:hover{background:rgba(243,239,228,.08)}
+
+/* hero */
+.hero{padding:40px 0 0}
+@media(min-width:900px){.hero{min-height:min(calc(100vh - 64px), 820px);display:flex;align-items:center}.hero .wrap{width:100%}}
+.hero-grid{display:grid;gap:32px}
+@media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-bottom:72px}}
+.eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-2);margin:0 0 16px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+h1{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.04;letter-spacing:-.02em;margin:0 0 20px;font-variation-settings:"opsz" 72}
+@media(min-width:900px){h1{font-size:64px}}
+.lead{font-size:18px;line-height:1.55;color:var(--ink-2);margin:0 0 28px;max-width:34rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.rating-line{margin:24px 0 0;font-size:15px;color:var(--ink-2);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.stars{color:var(--star);letter-spacing:1px;font-size:15px}
+
+.hero-art{border-radius:16px;overflow:hidden;background:var(--deep);position:relative;aspect-ratio:4/3}
+@media(min-width:900px){.hero-art{aspect-ratio:5/6;max-height:600px}}
+.hero-art svg{display:block;width:100%;height:100%}
+@media(max-width:899px){.hero-art{order:2;aspect-ratio:5/4}}
+
+/* sections */
+section{padding:72px 0}
+@media(min-width:900px){section{padding:104px 0}}
+h2{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-.015em;margin:0 0 12px}
+@media(min-width:900px){h2{font-size:42px}}
+.sec-head{max-width:36rem;margin-bottom:40px}
+.sec-head p{margin:0;color:var(--ink-2);font-size:17px}
+
+/* services: list with hairlines, asymmetric */
+.services-grid{display:grid;gap:40px}
+@media(min-width:900px){.services-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:32px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc svg{width:24px;height:24px;stroke:var(--accent);stroke-width:1.5;margin-top:2px}
+.svc h3{margin:0 0 4px;font-size:18px;font-weight:500}
+.svc p{margin:0;color:var(--ink-2);font-size:15px}
+@media(min-width:700px){.svc-list.two{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}}
+@media(min-width:700px){.svc-list.two .svc:nth-child(2){border-top:0}}
+
+/* reviews */
+.reviews{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rev-grid{display:grid;gap:32px}
+@media(min-width:900px){.rev-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px}}
+.quote{margin:0;padding:0}
+.quote p{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.28;letter-spacing:-.01em;margin:0 0 20px}
+@media(min-width:900px){.quote p{font-size:34px}}
+.quote footer,.mini footer{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.mini-stack{display:flex;flex-direction:column;gap:16px}
+.mini{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.mini p{margin:0 0 12px;font-size:16px;color:var(--ink)}
+.src{font-size:13px;color:var(--muted);margin:24px 0 0}
+
+/* area + hours */
+.split{display:grid;gap:40px}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:72px}}
+.places{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.places li{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;font-size:15px;color:var(--ink)}
+.hours{margin:24px 0 0;border-top:1px solid var(--line)}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;font-variant-numeric:tabular-nums}
+.hours dt,.hours dd{margin:0}
+.hours dd{color:var(--ink-2)}
+
+/* contact band */
+.contact{background:var(--deep);color:var(--deep-text);position:relative;overflow:hidden}
+.contact-grid{display:grid;gap:32px;position:relative}
+@media(min-width:900px){.contact-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:72px}}
+.contact h2{color:var(--deep-text)}
+.contact p{color:var(--deep-text-2);margin:0 0 28px;font-size:17px;max-width:32rem}
+.big-phone{font-family:var(--serif);font-size:36px;letter-spacing:-.01em;text-decoration:none;color:var(--deep-text);display:inline-block}
+@media(min-width:900px){.big-phone{font-size:48px}}
+.contact-card{border:1px solid rgba(243,239,228,.16);border-radius:16px;padding:24px}
+.contact-card dl{margin:0}
+.contact-card div{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid rgba(243,239,228,.12)}
+.contact-card div:first-child{padding-top:0}
+.contact-card div:last-child{border-bottom:0;padding-bottom:0}
+.contact-card dt{font-size:13px;color:var(--deep-text-2)}
+.contact-card dd{margin:0;font-size:17px}
+.contact-card a{text-decoration:none}
+.cypress-edge{position:absolute;right:-40px;bottom:-60px;width:320px;opacity:.18;pointer-events:none}
+
+footer.site{padding:32px 0 112px;font-size:14px;color:var(--muted)}
+@media(min-width:820px){footer.site{padding-bottom:32px}}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* mobile sticky call bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(246,243,236,.96);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:12px}
+.mbar .btn{flex:1;height:48px}
+@media(min-width:820px){.mbar{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5c-4.6 4.4-6.6 8.6-6.6 12.2 0 2.6 1.2 4.6 3.1 5.7" fill="none" stroke="#2f5a3c" stroke-width="1.6" stroke-linecap="round"/><path d="M16 2.5c4.6 4.4 6.6 8.6 6.6 12.2 0 2.6-1.2 4.6-3.1 5.7" fill="none" stroke="#2f5a3c" stroke-width="1.6" stroke-linecap="round"/><path d="M16 5v23" stroke="#2f5a3c" stroke-width="1.6" stroke-linecap="round"/><path d="M16 12.5l-3.6-2.4M16 12.5l3.6-2.4M16 18l-4.4-2.6M16 18l4.4-2.6" stroke="#2f5a3c" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span>Cypress Outdoor<span class="b2"> Services</span><small>Winter Garden, FL</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="tel:+13213104533">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      Call (321) 310-4533
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-bottom:0">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Landscaping in Winter Garden and nearby</p>
+        <h1>Yards planned around your pool, your drainage and Florida weather</h1>
+        <p class="lead">Cypress Outdoor Services designs, installs and maintains landscaping, irrigation and pavers for homes and businesses. Angel and his crew handle the work from start to finish.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+13213104533">Call for an estimate</a>
+          <a class="btn btn-ghost" href="mailto:cypressoutdoorservices@hotmail.com">Email us</a>
+        </div>
+        <p class="rating-line"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong style="font-weight:500">4.9</strong> from 54 Google reviews</span></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 500 600" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e9e2d0"/><stop offset="1" stop-color="#dcd8c2"/>
+            </linearGradient>
+            <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4a6b47"/><stop offset="1" stop-color="#37543a"/>
+            </linearGradient>
+            <linearGradient id="pool" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4f8f9a"/><stop offset="1" stop-color="#2f6b78"/>
+            </linearGradient>
+          </defs>
+          <rect width="500" height="600" fill="url(#sky)"/>
+          <circle cx="404" cy="96" r="38" fill="#f2e6c6" opacity=".85"/>
+          <!-- hedgerow -->
+          <g fill="#3f5c3d">
+            <ellipse cx="30" cy="236" rx="70" ry="44"/><ellipse cx="150" cy="226" rx="80" ry="52"/><ellipse cx="290" cy="232" rx="86" ry="48"/><ellipse cx="430" cy="226" rx="90" ry="52"/>
+          </g>
+          <g fill="#47663f" opacity=".9">
+            <ellipse cx="90" cy="248" rx="60" ry="34"/><ellipse cx="360" cy="246" rx="70" ry="36"/>
+          </g>
+          <!-- cypress trees, narrow columns -->
+          <g>
+            <path d="M372 70c-16 30-22 62-22 96 0 30 8 52 22 60 14-8 22-30 22-60 0-34-6-66-22-96z" fill="#2c4a33"/>
+            <path d="M372 96c-9 24-13 48-13 74 0 24 5 40 13 46z" fill="#365a3d"/>
+            <path d="M412 110c-12 24-17 50-17 76 0 24 6 42 17 48 11-6 17-24 17-48 0-26-5-52-17-76z" fill="#32543a"/>
+            <path d="M336 128c-10 20-14 42-14 64 0 20 5 36 14 42 9-6 14-22 14-42 0-22-4-44-14-64z" fill="#2f5037"/>
+          </g>
+          <!-- lawn -->
+          <path d="M0 262c140-16 320-16 500 0v338H0z" fill="url(#lawn)"/>
+          <!-- planting bed along the back -->
+          <path d="M0 276c150-14 340-14 500 0v22c-160-14-350-14-500 0z" fill="#5b4632" opacity=".55"/>
+          <g fill="#2f4b32">
+            <circle cx="40" cy="282" r="12"/><circle cx="72" cy="278" r="9"/><circle cx="112" cy="281" r="11"/><circle cx="250" cy="276" r="10"/><circle cx="286" cy="279" r="13"/><circle cx="470" cy="280" r="11"/>
+          </g>
+          <g fill="#8fae6a"><circle cx="58" cy="286" r="3"/><circle cx="270" cy="282" r="3"/><circle cx="104" cy="288" r="2.5"/></g>
+          <!-- pool -->
+          <g>
+            <rect x="34" y="330" width="214" height="230" rx="18" fill="#d8cdb6"/>
+            <rect x="46" y="342" width="190" height="206" rx="12" fill="url(#pool)"/>
+            <g stroke="#bfe0e3" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".55">
+              <path d="M70 380c14-8 28-8 42 0s28 8 42 0 28-8 42 0"/>
+              <path d="M64 430c14-8 28-8 42 0s28 8 42 0 28-8 42 0"/>
+              <path d="M76 484c14-8 28-8 42 0s28 8 42 0 28-8 36 0"/>
+            </g>
+          </g>
+          <!-- paver patio on the right -->
+          <g>
+            <path d="M276 322h224v278H276z" fill="#cbb995"/>
+            <g stroke="#ad9b78" stroke-width="2" fill="none">
+              <path d="M276 356h224M276 392h224M276 428h224M276 464h224M276 500h224M276 536h224M276 572h224"/>
+              <path d="M318 322v34M362 356v36M318 392v36M362 428v36M318 464v36M362 500v36M318 536v36M362 572v28M406 322v34M450 356v36M406 392v36M450 428v36M406 464v36M450 500v36M406 536v36M450 572v28"/>
+            </g>
+          </g>
+          <!-- sprinkler arc on lawn strip -->
+          <g stroke="#eef3ea" stroke-width="2" fill="none" stroke-linecap="round" opacity=".85">
+            <path d="M470 312v-12"/>
+            <path d="M470 300c-16-14-40-16-60-8"/>
+            <path d="M470 300c-8-20-24-32-44-34"/>
+          </g>
+          <g fill="#eef3ea" opacity=".8">
+            <circle cx="408" cy="292" r="2.4"/><circle cx="428" cy="268" r="2"/><circle cx="436" cy="298" r="1.8"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap services-grid">
+      <div>
+        <h2>What we do</h2>
+        <p style="color:var(--ink-2);font-size:17px;margin:0">From a full backyard redesign to keeping the lawn in shape month after month. Residential and commercial.</p>
+      </div>
+      <ul class="svc-list two">
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V9"/><path d="M12 9c0-3 2-6 6-6 0 4-2 6-6 6z"/><path d="M12 13c0-3-2-6-6-6 0 4 2 6 6 6z"/></svg>
+          <div><h3>Landscape design and installation</h3><p>Sod, rock, mulch, trees, shrubs and planting beds.</p></div>
+        </li>
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.4 6 10.6a6 6 0 0 1-12 0c0-4.2 6-10.6 6-10.6z"/></svg>
+          <div><h3>Irrigation and drainage</h3><p>Sprinkler systems and drainage work, including fixes for yards that hold water.</p></div>
+        </li>
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="8" height="6" rx="1"/><rect x="13" y="5" width="8" height="6" rx="1"/><rect x="3" y="13" width="5" height="6" rx="1"/><rect x="10" y="13" width="11" height="6" rx="1"/></svg>
+          <div><h3>Paver installation</h3><p>Patios, driveways and walkways.</p></div>
+        </li>
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"/><path d="M5 18c0-4 2-7 4-9"/><path d="M10 18c0-5 1-8 2-11"/><path d="M15 18c0-4 1-7 3-9"/><path d="M19 18c0-3 0-5 1-7"/></svg>
+          <div><h3>Lawn care and maintenance</h3><p>Ongoing upkeep and seasonal cleanups for homes and businesses.</p></div>
+        </li>
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2.3h6c0-1.1.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>
+          <div><h3>Landscape lighting</h3><p>Lighting for beds, paths and trees.</p></div>
+        </li>
+        <li class="svc">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c4-1 6-4 7-8"/><path d="M20 20c-4-1-6-4-7-8"/><path d="M11 12V4"/><path d="M11 7c-2 0-4-1-5-3 2-1 4 0 5 3z"/><path d="M11 7c2 0 4-1 5-3-2-1-4 0-5 3z"/></svg>
+          <div><h3>Tree and shrub work</h3><p>Cutting back overgrowth, trimming palms, replacing old shrubs.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What customers say on Google</h2>
+      </div>
+      <div class="rev-grid">
+        <blockquote class="quote">
+          <p>“Angel and team did our irrigation, drainage, and landscaping. It's been a year and our lawn still looks great. We've had no issues with drainage (which we did in the past).”</p>
+          <footer><span class="stars" aria-hidden="true">★★★★★</span> Rob Wallace, August 2026</footer>
+        </blockquote>
+        <div class="mini-stack">
+          <div class="mini">
+            <p>“They were able to transform our backyard into exactly what we were looking for. They were prompt, efficient, and hardworking.”</p>
+            <footer><span class="stars" aria-hidden="true">★★★★★</span> Casey Barker, February 2026</footer>
+          </div>
+          <div class="mini">
+            <p>“He handled everything—from the sod, rock, mulch, and tree installation—and even offered to trim some of the existing palms in my yard while his crew was here.”</p>
+            <footer><span class="stars" aria-hidden="true">★★★★★</span> Kaycee Jarman, July 2026</footer>
+          </div>
+        </div>
+      </div>
+      <p class="src">Quoted from public Google reviews.</p>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap split">
+      <div>
+        <h2>Where we work</h2>
+        <p style="color:var(--ink-2);font-size:17px;margin:0">Based in Winter Garden, serving nearby towns in west Orange and Lake counties.</p>
+        <ul class="places">
+          <li>Winter Garden</li><li>Windermere</li><li>Ocoee</li><li>Clermont</li><li>Gotha</li><li>Minneola</li><li>Montverde</li><li>Bay Hill</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <dl class="hours">
+          <div><dt>Monday</dt><dd>7 AM to 5 PM</dd></div>
+          <div><dt>Tuesday</dt><dd>7 AM to 6 PM</dd></div>
+          <div><dt>Wednesday</dt><dd>7 AM to 6 PM</dd></div>
+          <div><dt>Thursday</dt><dd>8 AM to 5 PM</dd></div>
+          <div><dt>Friday</dt><dd>7 AM to 5 PM</dd></div>
+          <div><dt>Saturday</dt><dd>7 AM to 5 PM</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <svg class="cypress-edge" viewBox="0 0 200 320" aria-hidden="true">
+      <path d="M100 10c-40 52-58 100-58 146 0 40 22 68 58 76 36-8 58-36 58-76 0-46-18-94-58-146z" fill="#f3efe4"/>
+      <path d="M100 232v80" stroke="#f3efe4" stroke-width="8"/>
+    </svg>
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Tell us what you want done in the yard</h2>
+        <p>Call or email and tell us what you have in mind.</p>
+        <a class="big-phone" href="tel:+13213104533">(321) 310-4533</a>
+        <div class="cta-row" style="margin-top:24px">
+          <a class="btn btn-light" href="tel:+13213104533">Call now</a>
+          <a class="btn btn-outline-light" href="mailto:cypressoutdoorservices@hotmail.com">Email us</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:+13213104533">(321) 310-4533</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:cypressoutdoorservices@hotmail.com">cypressoutdoorservices@hotmail.com</a></dd></div>
+          <div><dt>Address</dt><dd>733 S Woodland St, Winter Garden, FL 34787</dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/cypressoutdoorserviceinc">@cypressoutdoorserviceinc</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Cypress Outdoor Services Inc</span>
+    <span>Winter Garden, FL</span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-primary" href="tel:+13213104533">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-ghost" href="mailto:cypressoutdoorservices@hotmail.com">Email for an estimate</a>
+</div>
+</body>
+</html>
