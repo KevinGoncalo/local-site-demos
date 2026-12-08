@@ -9,7 +9,8 @@
 <meta name="description" content="Pressure washing and soft washing for house exteriors, driveways, sidewalks, pavers, pool enclosures and vinyl fencing. Free quotes. Call (917) 705-3399.">
 <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/hero-before.webp" as="image">
+<link rel="preload" href="img/hero-before-600.webp" as="image" media="(max-width: 899px)">
+<link rel="preload" href="img/hero-before.webp" as="image" media="(min-width: 900px)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Cpath d='M16 4l12 5v8c0 6-5 10-12 12C9 27 4 23 4 17V9z' fill='%23f4f2ed'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='9' font-weight='700' text-anchor='middle' fill='%23141414'%3ECPW%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Champion Pressure Washing, LLC","telephone":"+1-917-705-3399","email":"championpressurewashingllc@gmail.com","foundingDate":"2015","address":{"@type":"PostalAddress","streetAddress":"6719 Cultivation Way","addressLocality":"Winter Garden","addressRegion":"FL","postalCode":"34787","addressCountry":"US"},"url":"https://championpressurewashingorlando.com/","areaServed":"Orlando, FL","sameAs":["https://www.facebook.com/profile.php?id=100087537887952"]}</script>
 <style>
@@ -74,8 +75,8 @@ img{max-width:100%}
 @media(min-width:900px){.hero-copy{padding:56px 48px 56px max(40px,calc((100vw - 1180px)/2 + 40px))}}
 .kicker{margin:0 0 14px;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
 .wordmark{font-size:clamp(72px,24vw,150px);margin:0;line-height:.9}
-.hero h1{font-family:var(--sans);font-weight:600;font-size:clamp(26px,7vw,32px);line-height:1.15;letter-spacing:-.005em;margin:18px 0 0;max-width:16em;text-wrap:balance}
-@media(min-width:900px){.wordmark{font-size:clamp(60px,9vw,132px)}.hero h1{font-size:clamp(28px,2.6vw,38px)}}
+.hero h1{font-family:var(--sans);font-weight:600;font-size:clamp(56px,17.5vw,72px);line-height:1.05;letter-spacing:-.01em;margin:16px 0 0;max-width:14em;text-wrap:balance;overflow-wrap:normal;hyphens:none}
+@media(min-width:900px){.wordmark{font-size:clamp(60px,9vw,132px)}.hero h1{font-size:clamp(56px,5vw,72px)}}
 @media(max-width:359px){.wordmark{font-size:64px}.wrap,.hero-copy{padding-left:16px;padding-right:16px}}
 .hero .lead{font-size:20px;line-height:1.45;color:var(--ink-2);margin:14px 0 26px;max-width:30rem}
 @media(min-width:900px){.hero .lead{font-size:21px}}
@@ -133,7 +134,7 @@ h2.display{font-size:clamp(44px,8vw,84px)}
 @media(min-width:760px){.detail{grid-template-columns:300px 1fr;gap:40px}}
 .detail h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:34px;line-height:.95;margin:0}
 .detail p{margin:0;color:var(--on-dark-2);font-size:18px;max-width:40rem}
-.detail .back{display:inline-block;margin-top:12px;color:var(--on-dark);font-size:15px;font-weight:600;text-underline-offset:4px}
+.detail .back{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--on-dark);font-size:15px;font-weight:600;text-underline-offset:4px}
 
 /* gino */
 .gino-grid{display:grid;gap:36px}
@@ -145,6 +146,8 @@ h2.display{font-size:clamp(44px,8vw,84px)}
 .q footer{font-size:15px;color:var(--muted)}
 .src{font-size:14px;color:var(--muted);margin:18px 0 0}
 .src a{text-underline-offset:3px}
+.src a,.contact-list a,footer.site a{display:inline-flex;align-items:center;min-height:44px}
+.qform .form-note a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 
 /* quote */
 .quote-sec{background:var(--paper-2);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
@@ -213,8 +216,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       </div>
 
       <div class="ba" id="ba" style="--pos:50%">
-        <img class="before" src="img/hero-before.webp" width="868" height="1170" alt="Paver walkway and steps before cleaning, dark with dirt and mildew" fetchpriority="high">
-        <img class="after" src="img/hero-after.webp" width="868" height="1170" alt="The same paver walkway and steps after cleaning, red pavers showing again">
+        <img class="before" src="img/hero-before.webp" srcset="img/hero-before-600.webp 600w, img/hero-before.webp 868w" sizes="(min-width: 900px) 50vw, 100vw" width="868" height="1170" alt="Paver walkway and steps before cleaning, dark with dirt and mildew" fetchpriority="high">
+        <img class="after" src="img/hero-after.webp" srcset="img/hero-after-600.webp 600w, img/hero-after.webp 868w" sizes="(min-width: 900px) 50vw, 100vw" width="868" height="1170" alt="The same paver walkway and steps after cleaning, red pavers showing again">
         <span class="tag tag-b">Before</span>
         <span class="tag tag-a">After</span>
         <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
@@ -407,7 +410,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
         </label>
         <label>Message<textarea name="message"></textarea></label>
         <button class="btn btn-line" type="submit">Send quote request</button>
-        <p class="form-note" id="form-note" role="status" aria-live="polite">Demo form, not connected yet.</p>
+        <p class="form-note" id="form-note" role="status" aria-live="polite">Demo form, not connected yet. Call <a href="tel:+19177053399">(917) 705-3399</a> instead.</p>
       </form>
     </div>
   </section>
