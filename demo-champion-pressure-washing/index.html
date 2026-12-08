@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://championpressurewashingorlando.com/">
 <title>Champion Pressure Washing, LLC | Pressure Washing in Orlando, FL</title>
 <meta name="description" content="Pressure washing and soft washing for house exteriors, driveways, sidewalks, pavers, pool enclosures and vinyl fencing. Free quotes. Call (917) 705-3399.">
 <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/hero-before.webp" as="image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Cpath d='M16 4l12 5v8c0 6-5 10-12 12C9 27 4 23 4 17V9z' fill='%23f4f2ed'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='9' font-weight='700' text-anchor='middle' fill='%23141414'%3ECPW%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Champion Pressure Washing, LLC","telephone":"+1-917-705-3399","email":"championpressurewashingllc@gmail.com","foundingDate":"2015","address":{"@type":"PostalAddress","streetAddress":"6719 Cultivation Way","addressLocality":"Winter Garden","addressRegion":"FL","postalCode":"34787","addressCountry":"US"},"url":"https://kevingoncalo.github.io/local-site-demos/demo-champion-pressure-washing/","sameAs":["https://www.facebook.com/profile.php?id=100087537887952","https://www.google.com/maps/search/?api=1&query=Champion%20Pressure%20Washing%20LLC&query_place_id=ChIJW5S7bQp_54gRxInpWBumtKU"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Champion Pressure Washing, LLC","telephone":"+1-917-705-3399","email":"championpressurewashingllc@gmail.com","foundingDate":"2015","address":{"@type":"PostalAddress","streetAddress":"6719 Cultivation Way","addressLocality":"Winter Garden","addressRegion":"FL","postalCode":"34787","addressCountry":"US"},"url":"https://championpressurewashingorlando.com/","areaServed":"Orlando, FL","sameAs":["https://www.facebook.com/profile.php?id=100087537887952"]}</script>
 <style>
 @font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin.woff2) format("woff2")}
 @font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-400-latin.woff2) format("woff2")}
@@ -25,8 +26,8 @@
   --muted:#5c5c58;
   --line:#141414;
   --hair:rgba(20,20,20,.16);
-  --call:#1f5f8b;       /* clean-water blue, used only on call buttons */
-  --call-hover:#17496b;
+  --gold:#c9a227;       /* Champion gold, used only on call buttons and the slider knob */
+  --gold-hover:#b8921f;
   --on-dark:#f4f2ed;
   --on-dark-2:#bdbbb4;
   --display:"Anton","Arial Narrow",Impact,sans-serif;
@@ -56,8 +57,8 @@ img{max-width:100%}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;font-family:var(--sans);font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--ink);border-radius:2px;white-space:nowrap;cursor:pointer}
 .btn svg{width:18px;height:18px;flex:none}
-.btn-call{background:var(--call);border-color:var(--call);color:#fff}
-.btn-call:hover{background:var(--call-hover);border-color:var(--call-hover)}
+.btn-call{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn-call:hover{background:var(--gold-hover);border-color:var(--gold-hover)}
 .btn-line{background:transparent;color:var(--ink)}
 .btn-line:hover{background:var(--paper-2)}
 .btn-sm{min-height:44px;padding:0 14px;font-size:16px}
@@ -72,10 +73,12 @@ img{max-width:100%}
 .hero-copy{padding:36px 20px 32px;display:flex;flex-direction:column;justify-content:center}
 @media(min-width:900px){.hero-copy{padding:56px 48px 56px max(40px,calc((100vw - 1180px)/2 + 40px))}}
 .kicker{margin:0 0 14px;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
-.hero h1{font-size:clamp(60px,22vw,150px);margin:0 0 6px}
-@media(max-width:359px){.hero h1{font-size:64px}.wrap,.hero-copy{padding-left:16px;padding-right:16px}}
-.hero h1 .sub{display:block;font-size:.36em;letter-spacing:.04em;margin-top:.12em}
-.hero .lead{font-size:19px;line-height:1.45;color:var(--ink-2);margin:18px 0 26px;max-width:30rem}
+.wordmark{font-size:clamp(72px,24vw,150px);margin:0;line-height:.9}
+.hero h1{font-family:var(--sans);font-weight:600;font-size:clamp(26px,7vw,32px);line-height:1.15;letter-spacing:-.005em;margin:18px 0 0;max-width:16em;text-wrap:balance}
+@media(min-width:900px){.wordmark{font-size:clamp(60px,9vw,132px)}.hero h1{font-size:clamp(28px,2.6vw,38px)}}
+@media(max-width:359px){.wordmark{font-size:64px}.wrap,.hero-copy{padding-left:16px;padding-right:16px}}
+.hero .lead{font-size:20px;line-height:1.45;color:var(--ink-2);margin:14px 0 26px;max-width:30rem}
+@media(min-width:900px){.hero .lead{font-size:21px}}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:400px){.cta-row .btn{flex:1 1 100%}}
 .rating{margin:22px 0 0;font-size:16px;color:var(--ink-2)}
@@ -91,9 +94,9 @@ img{max-width:100%}
 .ba .tag-b{left:14px}
 .ba .tag-a{right:14px}
 .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:var(--paper);transform:translateX(-50%);pointer-events:none;box-shadow:0 0 0 1px rgba(20,20,20,.5)}
-.ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600}
+.ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--gold);color:var(--ink);border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600}
 .ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
-.ba input[type=range]:focus-visible+.handle .knob,.ba:focus-within .knob{outline:3px solid var(--call);outline-offset:2px}
+.ba input[type=range]:focus-visible+.handle .knob,.ba:focus-within .knob{outline:3px solid var(--ink);outline-offset:2px}
 .ba-note{position:absolute;left:14px;bottom:12px;font-size:13px;background:rgba(20,20,20,.78);color:#fff;padding:4px 8px;pointer-events:none}
 
 /* sections */
@@ -108,17 +111,18 @@ h2.display{font-size:clamp(44px,8vw,84px)}
 .rows{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .row{border-bottom:1px solid var(--ink)}
 .row>a{display:grid;grid-template-columns:44px 1fr;gap:8px 12px;padding:22px 0;text-decoration:none;align-items:start}
-@media(min-width:760px){.row>a{grid-template-columns:72px minmax(0,1fr) 300px;gap:28px;align-items:center;padding:26px 0}}
+@media(min-width:760px){.row>a{grid-template-columns:72px minmax(0,1fr) 40%;gap:28px;align-items:center;padding:26px 0}}
 .num{font-family:var(--display);font-size:30px;line-height:1;color:var(--ink)}
 @media(min-width:760px){.num{font-size:44px}}
 .row h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:32px;line-height:.95;margin:0 0 6px}
 @media(min-width:760px){.row h3{font-size:46px}}
-.row p{margin:0;color:var(--ink-2);font-size:17px;max-width:34rem}
+.row p{margin:0;color:var(--ink-2);font-size:17px;max-width:30rem}
 .row .more{display:inline-block;margin-top:8px;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 .pair{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:12px;max-width:420px}
 @media(min-width:760px){.pair{grid-column:3;margin-top:0}}
 .pair figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
 .pair img{width:100%;height:100%;object-fit:cover;display:block}
+.pair img.pos-r{object-position:100% 50%}
 .pair figcaption{position:absolute;left:0;bottom:0;background:var(--paper);border-top:1px solid var(--ink);border-right:1px solid var(--ink);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px}
 .row>a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 
@@ -158,6 +162,7 @@ h2.display{font-size:clamp(44px,8vw,84px)}
 .qform textarea{min-height:110px;resize:vertical}
 .qform .hp{position:absolute;left:-9999px}
 .qform small{font-size:13px;color:var(--muted)}
+.qform .form-note{display:block;margin:0;padding:10px 12px;border:1px dashed var(--ink);font-size:15px;font-weight:600;color:var(--ink);background:var(--paper-2)}
 
 /* footer */
 footer.site{padding:36px 0 120px;font-size:15px;color:var(--muted)}
@@ -167,6 +172,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 /* mobile sticky call bar */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--paper);border-top:2px solid var(--ink);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px}
 .mbar .btn{flex:1}
+.mbar .btn-line{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.mbar .btn-line:hover{background:#000}
 @media(min-width:860px){.mbar{display:none}}
 </style>
 </head>
@@ -194,9 +201,10 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
   <section class="hero" style="padding:0">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="kicker">Pressure washing · Orlando, Florida · Residential and commercial</p>
-        <h1 class="display">Champion<span class="sub">Pressure Washing, LLC</span></h1>
-        <p class="lead">House exteriors, driveways, sidewalks, pavers, pool enclosures and vinyl fencing, cleaned by Gino and his team.</p>
+        <p class="kicker">Orlando, FL · Residential &amp; commercial</p>
+        <p class="wordmark display" aria-hidden="true">Champion</p>
+        <h1>Pressure washing in Orlando, done by Gino and his team</h1>
+        <p class="lead">House exteriors, driveways, sidewalks, pavers, pool enclosures and vinyl fences. Free quotes, residential and commercial.</p>
         <div class="cta-row">
           <a class="btn btn-call" href="tel:+19177053399">Call (917) 705-3399</a>
           <a class="btn btn-line" href="#quote">Request a free quote</a>
@@ -205,8 +213,8 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       </div>
 
       <div class="ba" id="ba" style="--pos:50%">
-        <img class="before" src="img/hero-before.webp" width="900" height="1200" alt="Paver walkway and steps before cleaning, dark with dirt and mildew" fetchpriority="high">
-        <img class="after" src="img/hero-after.webp" width="900" height="1200" alt="The same paver walkway and steps after cleaning, red pavers showing again">
+        <img class="before" src="img/hero-before.webp" width="868" height="1170" alt="Paver walkway and steps before cleaning, dark with dirt and mildew" fetchpriority="high">
+        <img class="after" src="img/hero-after.webp" width="868" height="1170" alt="The same paver walkway and steps after cleaning, red pavers showing again">
         <span class="tag tag-b">Before</span>
         <span class="tag tag-a">After</span>
         <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
@@ -228,7 +236,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">01</span>
             <span>
               <h3>House exterior</h3>
-              <p>Soft washing for siding, trim, windows and other exterior surfaces.</p>
+              <p>Soft washing for siding, trim and windows, gentle on the surface.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
@@ -242,12 +250,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">02</span>
             <span>
               <h3>Driveways</h3>
-              <p>Pressure washing that removes mildew and moss from driveways.</p>
+              <p>Clears the mildew and moss off your driveway.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
-              <figure><img src="img/driveway-before.webp" width="700" height="345" loading="lazy" alt="Dark, stained paver driveway before cleaning"><figcaption>Before</figcaption></figure>
-              <figure><img src="img/driveway-after.webp" width="700" height="345" loading="lazy" alt="The same paver driveway after cleaning, paver colors showing again"><figcaption>After</figcaption></figure>
+              <figure><img src="img/driveway-before.webp" width="413" height="1101" loading="lazy" alt="Concrete driveway, dark and stained before cleaning"><figcaption>Before</figcaption></figure>
+              <figure><img src="img/driveway-after.webp" width="414" height="1101" loading="lazy" alt="The same concrete driveway after cleaning, light gray again"><figcaption>After</figcaption></figure>
             </span>
           </a>
         </li>
@@ -256,12 +264,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">03</span>
             <span>
               <h3>Sidewalks and curbs</h3>
-              <p>Hot water, pressure washing and cleaning detergents to remove dirt, mildew, gum and mold.</p>
+              <p>Hot water and detergent for dirt, mildew, gum and mold.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
-              <figure><img src="img/sidewalk-before.webp" width="295" height="156" loading="lazy" alt="Concrete sidewalk, dark and stained before cleaning"><figcaption>Before</figcaption></figure>
-              <figure><img src="img/sidewalk-after.webp" width="312" height="156" loading="lazy" alt="The same sidewalk after cleaning, light gray again"><figcaption>After</figcaption></figure>
+              <figure><img class="pos-r" src="img/sidewalk-before.webp" width="295" height="156" loading="lazy" alt="Concrete sidewalk, dark and stained before cleaning"><figcaption>Before</figcaption></figure>
+              <figure><img class="pos-r" src="img/sidewalk-after.webp" width="312" height="156" loading="lazy" alt="The same sidewalk after cleaning, light gray again"><figcaption>After</figcaption></figure>
             </span>
           </a>
         </li>
@@ -270,7 +278,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">04</span>
             <span>
               <h3>Pavers</h3>
-              <p>Paver cleaning at the right pressure for the material, to remove mold, dirt and fungi.</p>
+              <p>Pressure set for the paver, so the mold comes off and the pavers stay put.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
@@ -284,12 +292,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">05</span>
             <span>
               <h3>Pool enclosures</h3>
-              <p>The frame and screen are spray washed to remove dirt, plus pool deck cleaning.</p>
+              <p>Frame and screens washed down, pool deck too.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
-              <figure><img src="img/pool-before.webp" width="760" height="358" loading="lazy" alt="Pool enclosure screens with green and brown staining before cleaning"><figcaption>Before</figcaption></figure>
-              <figure><img src="img/pool-after.webp" width="760" height="360" loading="lazy" alt="The same pool enclosure screens after cleaning"><figcaption>After</figcaption></figure>
+              <figure><img src="img/pool-before.webp" width="780" height="444" loading="lazy" alt="Pool enclosure screens with green and brown staining before cleaning"><figcaption>Before</figcaption></figure>
+              <figure><img src="img/pool-after.webp" width="780" height="443" loading="lazy" alt="The same pool enclosure screens after cleaning"><figcaption>After</figcaption></figure>
             </span>
           </a>
         </li>
@@ -298,12 +306,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
             <span class="num">06</span>
             <span>
               <h3>Vinyl fencing</h3>
-              <p>Cleaning vinyl fences of algae, debris and leaves.</p>
+              <p>Algae, dirt and leaf stains washed off your vinyl fence.</p>
               <span class="more">Details</span>
             </span>
             <span class="pair">
-              <figure><img src="img/vinyl-before.webp" width="760" height="372" loading="lazy" alt="Vinyl fence with green and dark mildew streaks before cleaning"><figcaption>Before</figcaption></figure>
-              <figure><img src="img/vinyl-after.webp" width="760" height="372" loading="lazy" alt="The same vinyl fence after cleaning, white again"><figcaption>After</figcaption></figure>
+              <figure><img src="img/vinyl-before.webp" width="600" height="396" loading="lazy" alt="Vinyl fence with green and dark mildew streaks before cleaning"><figcaption>Before</figcaption></figure>
+              <figure><img src="img/vinyl-after.webp" width="600" height="348" loading="lazy" alt="The same vinyl fence after cleaning, white again"><figcaption>After</figcaption></figure>
             </span>
           </a>
         </li>
@@ -333,11 +341,11 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
         </div>
         <div class="detail" id="pool-enclosures">
           <h3>05 Pool enclosures</h3>
-          <div><p>The enclosure frame and screen are spray washed to remove dirt. The team also cleans pool decks.</p><a class="back" href="#services">Back to services</a></div>
+          <div><p>Gino's team sprays down the frame and screens to get the dirt off, and cleans the pool deck while they're there.</p><a class="back" href="#services">Back to services</a></div>
         </div>
         <div class="detail" id="vinyl-fencing">
           <h3>06 Vinyl fencing</h3>
-          <div><p>Vinyl fences collect algae, debris and leaves over time. Champion cleans them off.</p><a class="back" href="#services">Back to services</a></div>
+          <div><p>Vinyl fences pick up algae and leaf stains over time. Champion washes them back to white.</p><a class="back" href="#services">Back to services</a></div>
         </div>
       </div>
     </div>
@@ -354,7 +362,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
         <div class="quotes">
           <blockquote class="q">
             <p>“Gino came to us highly recommended, and he didn’t just meet those expectations, he surpassed them by a mile. We originally booked him for cleaning our sidewalk to meet the HOA requirements, and after he did that for us, we had him back to do our paver driveway, and then our entire travertine back yard and pool deck. He is amazing!! Don’t hesitate to contact him he is the real deal!!”</p>
-            <footer><span class="stars" aria-hidden="true">★★★★★</span> IAN BRENNER, November 2026</footer>
+            <footer><span class="stars" aria-hidden="true">★★★★★</span> Ian Brenner, November 2026</footer>
           </blockquote>
           <blockquote class="q">
             <p>“Gino powerwashed my sidewalks that were blackened/stained by large oaks over time.  When he completed the cleaning, it was like new again!  Great service at a great price…thanks!!!”</p>
@@ -374,17 +382,14 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="wrap quote-grid">
       <div>
         <h2 class="display">Request a free quote</h2>
-        <p class="sec-intro">Call, or send the form with a few details about the job.</p>
+        <p class="sec-intro">Call, or fill in the form with a few details about the job.</p>
         <a class="big-phone" href="tel:+19177053399">(917) 705-3399</a>
         <dl class="contact-list">
           <div><dt>Email</dt><dd><a href="mailto:championpressurewashingllc@gmail.com">championpressurewashingllc@gmail.com</a></dd></div>
           <div><dt>Address</dt><dd>6719 Cultivation Way, Winter Garden, FL 34787</dd></div>
         </dl>
       </div>
-      <form class="qform" action="https://formsubmit.co/championpressurewashingllc@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New quote request from your website">
-        <input type="hidden" name="_template" value="table">
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <form class="qform" id="quote-form" onsubmit="return false">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
         <label>Email<input name="email" type="email" autocomplete="email"></label>
@@ -402,7 +407,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
         </label>
         <label>Message<textarea name="message"></textarea></label>
         <button class="btn btn-line" type="submit">Send quote request</button>
-        <small>Goes straight to championpressurewashingllc@gmail.com.</small>
+        <p class="form-note" id="form-note" role="status" aria-live="polite">Demo form, not connected yet.</p>
       </form>
     </div>
   </section>
@@ -426,6 +431,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
 <script>
 (function(){
+  var f=document.getElementById('quote-form'); if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('form-note');if(n){n.hidden=false;}});}
   var y=document.getElementById('year'); if(y){y.textContent=new Date().getFullYear();}
   var ba=document.getElementById('ba'); if(!ba) return;
   var r=ba.querySelector('input[type=range]');
